@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA Fashion Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="#home" class="logo">VELORA<span>.</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#categories">Categories</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  
+    <button class="cart-button" id="cartButton" aria-label="Shopping cart">
+  🛒
+  <span id="cartCount">0</span>
+</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WINTER COLLECTION . 2026</p>
+        <h1>Wrap up in <br>your own style.</h1>
+        <p>Cozy layers,timeless look,and winter essentials made for you.</p>
+        <a href="#shop" class="primary-button">Shop Winter</a>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-heading">
+        <p class="eyebrow">FIND YOUR STYLE</p>
+        <h2>Shop by category</h2>
+      </div>
+      <div class="category-grid">
+        <button class="category-card" data-category="Coats">
+          <img src="photo_2026-11-18_13-17-00.jpg" alt="Coats">
+          <span>Coats</span>
+        </button>
+        <button class="category-card" data-category="Sweaters">
+          <img src="photo_2026-11-18_13-20-44.jpg" alt="Sweaters">
+          <span>Sweaters</span>
+        </button>
+        <button class="category-card" data-category="Jackets">
+          <img src="photo_2026-11-18_13-20-33.jpg" alt="Jackets">
+          <span>Jackets</span>
+        </button>
+        <button class="category-card" data-category="Boots">
+          <img src="photo_2026-11-18_13-21-54.jpg" alt="Boots">
+          <span>Boots</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section products-section" id="shop">
+      <div class="section-heading">
+        <p class="eyebrow">THE LATEST EDIT</p>
+        <h2>Our collection</h2>
+        <p>Winter warmth,effortlessly styled.</p>
+      </div>
+      <div class="filter-buttons" id="filterButtons">
+        <button class="filter-button active" data-category="All">All</button>
+        <button class="filter-button" data-category="Gloves">Gloves </button>
+        <button class="filter-button" data-category="Dresses">Dresses</button>
+        <button class="filter-button" data-category="Jackets">Jackets</button>
+        <button class="filter-button" data-category="Boots">Boots</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="newsletter" id="contact">
+      <p class="eyebrow">STAY IN THE LOOP</p>
+      <h2>A little style in your inbox.</h2>
+      <p>Follow us for new arrivals, outfit ideas and more.</p>
+      <a href="mailto:hello@elan-fashion.com" class="primary-button">Contact Us</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">VELORA<span>.</span></a>
+    <p>Everyday style, thoughtfully chosen.</p>
+    <div class="social-links">
+      <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+      <a href="https://www.pinterest.com/" target="_blank" rel="noreferrer">Pinterest</a>
+      <a href="mailto:hello@elan-fashion.com">Email</a>
+    </div>
+    <p class="copyright">© 2026 VELORA Fashion Store. All rights reserved.</p>
+  </footer>
+
+  <div class="cart-message" id="cartMessage" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
